@@ -4,8 +4,10 @@ namesuffix: calathocercos
 meaning: klarer Kopf
 published: 2022-05-12
 dotm:
+  - month: 2027-01-01
   - month: 2022-06-01
 image: ../../assets/images/homalocephal.jpg
+category: Dinos
 tags:
   - Herbivore 🌿
   - Kreide 🦴
@@ -17,7 +19,6 @@ locations:
 finder: Maryanska & Osmolska
 weight: 30-60kg
 size: 1,8-3m
-category: Dinos
 years: "70"
 family: Pachycephalosauria
 ---
